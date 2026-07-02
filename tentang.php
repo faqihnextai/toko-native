@@ -1,0 +1,39 @@
+<?php
+if (session_status() === PHP_SESSION_NONE) {
+    session_start();
+}
+include 'includes/header.php';
+?>
+
+<div class="row justify-content-center">
+    <div class="col-md-8 text-center">
+        <h2 class="fw-bold mb-3 text-dark">Tentang CleanHouse</h2>
+        <p class="lead text-muted">Penyedia layanan kebersihan panggilan terpercaya untuk rumah, apartemen, dan ruang usaha Anda.</p>
+        <hr class="my-4 text-secondary opacity-25">
+    </div>
+</div>
+
+<div class="row justify-content-center align-items-center g-4 mt-2">
+    <div class="col-md-6">
+        <h4 class="fw-bold text-info">Mengapa Memilih Kami?</h4>
+        <p class="text-muted">Kami memahami bahwa waktu Anda sangat berharga. CleanHouse hadir untuk memberikan efisiensi tanpa mengorbankan kualitas kebersihan tempat tinggal Anda.</p>
+        <ul class="list-unstyled text-muted small">
+            <li class="mb-2">✓ <strong>Tim Profesional:</strong> Teknisi kebersihan terlatih, jujur, dan beridentitas jelas.</li>
+            <li class="mb-2">✓ <strong>Peralatan Modern:</strong> Menggunakan vacuum hydro-cleaner anti tungau dan antiseptik standar.</li>
+            <li class="mb-2">✓ <strong>Sistem Fleksibel:</strong> Pesan langsung via web, tim kami langsung meluncur ke lokasi sesuai jadwal.</li>
+        </ul>
+    </div>
+    <div class="col-md-5">
+        <div class="card border-0 shadow-sm bg-white p-4">
+            <h5 class="fw-bold mb-3 text-dark">Alur Pemesanan</h5>
+            <ol class="small text-muted ps-3 mb-0">
+                <li class="mb-2">Daftar/Login ke dalam akun Anda.</li>
+                <li class="mb-2">Pilih kategori jasa (Pembersihan harian, cuci kasur, kerak kamar mandi, dll).</li>
+                <li class="mb-2">Tentukan kuantitas sesi layanan lalu klik Pesan.</li>
+                <li class="mb-2">Simpan atau cetak struk lunas sebagai bukti sah reservasi jadwal.</li>
+            </ol>
+        </div>
+    </div>
+</div>
+
+<?php include 'includes/footer.php'; ?>
